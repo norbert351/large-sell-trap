@@ -1,0 +1,7 @@
+        name = "large-sell-trap"
+version = "0.1.0"
+description = "Large-sell throttle trap: triggers cooldown when a single swap removes >X% of LP reserves"
+chains = ["ethereum:goerli"]
+interval = 15
+contract = "LargeSellTrap"
+response_contract = "ResponseContract"
